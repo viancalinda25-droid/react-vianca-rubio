@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+:root{
+  --rosa-claro: #fff1f6;
+  --rosa-2: #ffe6ef;
+  --rosa-acento: #ff8ac4;
+  --marron-suave: #7b4356;
+  --sombra: rgba(199,105,139,0.12);
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,var(--rosa-claro), #ffffff);
+  color: var(--marron-suave);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:0;
+}
